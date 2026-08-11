@@ -14,7 +14,7 @@
 ┌──────────────────────────────────────────────────────────────┐
 │ SECURITY PROFILE                                             │
 ├──────────────────────────────────────────────────────────────┤
-│ NAME      : Laxmi Nagare                                     │
+│ NAME      : Laxmi Dahale                                     │
 │ LOCATION  : Nashik, Maharashtra                              │
 │ ROLE      : Cyber Security Analyst (Aspiring)                │
 │ STATUS    : Monitoring Threat Landscape                      │
@@ -28,7 +28,7 @@
 ```bash
 #!/bin/bash
 
-Name="Laxmi Nagare"
+Name="Laxmi Dahale"
 Role="Cyber Security Analyst"
 Focus="SOC Operations"
 
