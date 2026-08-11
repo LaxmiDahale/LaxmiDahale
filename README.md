@@ -174,7 +174,7 @@ Incident Investigation
 
 ```bash
 Email      : janvidahale30@gmail.com
-LinkedIn   : linkedin.com/in/laxmi-nagare-a377aa412
+LinkedIn   : linkedin.com/in/laxmi-nagare
 Location   : Nashik, India
 ```
 
