@@ -148,6 +148,11 @@ Incident Investigation
 
   "platforms": [
     "TryHackMe",
+    "HackTheBox",
+    "Bandit",
+    "Nmap",
+    "WireShark",
+    "Splunk Enterprize",
     "Cisco Networking Academy",
     "Forage"
   ],
